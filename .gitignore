@@ -1,0 +1,13 @@
+# Large artefacts — hosted on Google Drive, see README
+data.zip
+data/
+models/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.ipynb_checkpoints/
